@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bug-hunter-game.onrender.com/sitemap.xml
